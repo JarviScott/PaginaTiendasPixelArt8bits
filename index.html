@@ -12,56 +12,103 @@
     <title>Tiendas Online</title>
 </head>
 <!--INICIO DE LA PAGINA-->
-<header><h1>PRIMERA PAGINA DE JAVIER</h1></header>
-<nav>Hola, bienvenido/a a mi primera pagina, espero sea de tu agrado</nav>
-   
 <body>
+    <header>
+        <div class="header-banner">
+            <h1>PRIMERA PÁGINA DE JAVIER</h1>
+        </div>
+    </header>
+
+    <nav>
+        <div class="nav-dialog">
+            Hola, bienvenido/a a mi primera página, espero sea de tu agrado.
+        </div>
+    </nav>
+   
     <main>
         <!--Redes Sociales-->
         <aside id="lado_izquierdo">
-            <p>Otras formas de contactarme</p>
-            <a class="img" target="_blank" href="https://www.facebook.com/share/16HLH7RBFN/"><img src="img/facebook_logo.png" height="200"></a>
-            <p>Mi facebook...</p>
-            <a class="img" target="_blank" href="https://www.instagram.com/jarm.2005?igsh=MWM4azR0aG0xM2tvdA=="><img src="img/instragram_logo.png" height="200"></a>
-            <p>Mi instagram...</p>
+            <p class="section-title">Otras formas de contactarme</p>
+            
+            <div class="social-card">
+                <a class="social-btn facebook" target="_blank" href="https://www.facebook.com/share/16HLH7RBFN/">
+                    <img src="img/facebook_logo.png" alt="Facebook logo">
+                </a>
+                <p class="social-text">Mi facebook...</p>
+            </div>
+            
+            <div class="social-card">
+                <a class="social-btn instagram" target="_blank" href="https://www.instagram.com/jarm.2005?igsh=MWM4azR0aG0xM2tvdA==">
+                    <img src="img/instragram_logo.png" alt="Instagram logo">
+                </a>
+                <p class="social-text">Mi instagram...</p>
+            </div>
         </aside>
 
         <!--Articulo presentado-->
         <article>
-            <h1>En que puedo ayudarte?</h1>
-            <section>  <!--Seccion de Tiendas-->
-                <h2 class="Subtitulo">LISTA DE TIENDAS ONLINE?</h2>
-             <!--(Target="_blank") es para que el link se cargue en otra pestaña--> 
-                <a class="img" target="_blank" href="https://es.aliexpress.com/?gatewayAdapt=glo2esp"><img src="img/AliExpress_logo.png" height="100"></a>
-                <a class="img" target="_blank" href="https://www.amazon.com/-/es/"><img src="img/amazon_logo.png" height="100"></a>
-                <a class="img" target="_blank" href="https://www.mercadolibre.com.ve/"><img src="img/MercadoLibre_logo.png" height="100"></a>
-                <a class="img" target="_blank" href="https://ve.ebay.com/"><img src="img/ebay_logo.jpg" height="100"></a>
-                <a class="img" target="_blank" href="https://us.shein.com"><img src="img/shein_logo.png" height="100"></a>
-                <a class="img" target="_blank" href="https://www.alibaba.com"><img src="img/alibaba_logo.png" height="100"></a>
+            <h1 class="main-title">¿En qué puedo ayudarte?</h1>
+            
+            <section class="retro-panel">  <!--Seccion de Tiendas-->
+                <h2 class="subtitulo">¿LISTA DE TIENDAS ONLINE?</h2>
+                <!--(Target="_blank") es para que el link se cargue en otra pestaña--> 
+                <div class="shop-grid">
+                    <a class="shop-card" target="_blank" href="https://es.aliexpress.com/?gatewayAdapt=glo2esp">
+                        <img src="img/AliExpress_logo.png" alt="AliExpress">
+                    </a>
+                    <a class="shop-card" target="_blank" href="https://www.amazon.com/-/es/">
+                        <img src="img/amazon_logo.png" alt="Amazon">
+                    </a>
+                    <a class="shop-card" target="_blank" href="https://www.mercadolibre.com.ve/">
+                        <img src="img/MercadoLibre_logo.png" alt="MercadoLibre">
+                    </a>
+                    <a class="shop-card" target="_blank" href="https://ve.ebay.com/">
+                        <img src="img/ebay_logo.jpg" alt="eBay">
+                    </a>
+                    <a class="shop-card" target="_blank" href="https://us.shein.com">
+                        <img src="img/shein_logo.png" alt="Shein">
+                    </a>
+                    <a class="shop-card" target="_blank" href="https://www.alibaba.com">
+                        <img src="img/alibaba_logo.png" alt="Alibaba">
+                    </a>
+                </div>
             </section>
 
-            <section> <!--Seccion de tasa del dia-->
-                <h2>NECESITAS SABER EL PRECIO DEL DOLAR ACTUALIZADO?</h2>
-                <p>No te preocupes, aqui tienes unas paginas de <br> confianza para que estes al tanto</p>
-                <a class="img" target="_blank" href="https://alcambio.app/"><img src="img/AlCambio.png" height="100"></a>
-                <a class="img" target="_blank" href="https://www.bcv.org.ve"><img src="img/bcv_logo.png" height="100"></a>
+            <section class="retro-panel"> <!--Seccion de tasa del dia-->
+                <h2 class="subtitulo">¿NECESITAS SABER EL PRECIO DEL DÓLAR ACTUALIZADO?</h2>
+                <p class="section-desc">No te preocupes, aquí tienes unas páginas de confianza para que estés al tanto:</p>
+                <div class="rate-grid">
+                    <a class="shop-card" target="_blank" href="https://alcambio.app/">
+                        <img src="img/AlCambio.png" alt="AlCambio">
+                    </a>
+                    <a class="shop-card" target="_blank" href="https://www.bcv.org.ve">
+                        <img src="img/bcv_logo.png" alt="BCV">
+                    </a>
+                </div>
             </section>
         </article>
     
         <!--Contenido adicional-->
         <aside id="lado_derecho">
-            <img src="img/hollow_knight.gif" height="200">
-            <p>Este es un apartado extra, no es relevante a la informacion de la pagina</p>
-            <img src="img/jake_bailando.gif" alt="200">
-            <p>Al igual que esta otra imagen, solo es entretenimiento</p> 
+            <p class="section-title">Zona de Entretenimiento</p>
+            <div class="retro-screen-wrapper">
+                <div class="retro-screen">
+                    <img src="img/hollow_knight.gif" alt="Hollow Knight">
+                </div>
+                <p class="screen-desc">Este es un apartado extra, no es relevante a la información de la página</p>
+            </div>
+            <div class="retro-screen-wrapper">
+                <div class="retro-screen">
+                    <img src="img/jake_bailando.gif" alt="Jake bailando">
+                </div>
+                <p class="screen-desc">Al igual que esta otra imagen, solo es entretenimiento</p> 
+            </div>
         </aside>
     </main>
    
     <footer> <!--El "mailto" es para que envies un mensaje automaticamente a mi correo-->
-        <section>
-            <a target="_blank" href="mailto:jarmolina2015@gmail.com">Contactame Aqui</a>
-        </section>
-        <p>Gracias por ver mi pagina</p>
+        <p class="footer-thanks">Gracias por ver mi página</p>
+        <a class="footer-contact-btn" target="_blank" href="mailto:jarmolina2015@gmail.com">Contáctame Aquí</a>
     </footer>
 </body>
 </html>
